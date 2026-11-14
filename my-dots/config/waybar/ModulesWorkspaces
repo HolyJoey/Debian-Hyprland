@@ -244,6 +244,7 @@
 		// drop-down terminal lives on the hidden scratchpad, but Waybar files it under
 		// a normal workspace; an empty rewrite hides it from the workspace icons
 		"class<kitty-dropterm>": "",
+		"class<[Rr]ofi>": "",
 		"class<com.mitchellh.ghostty>": " ",
 		"class<org.wezfurlong.wezterm>": " ",
 		"class<waveterm>": " 🌊",
