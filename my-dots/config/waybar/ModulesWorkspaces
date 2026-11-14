@@ -324,6 +324,7 @@
 		"class<vswaybar-studio>": "󰛼 ",
 		"class<nwg-displays>": " ",
 		"class<([Pp]avucontrol|org.pulseaudio.pavucontrol)>": "󱡫 ",
+		"class<[Bb]oosteroid>": "󰊗 ",
 		"class<steam>": " ",
 		"class<(thunar|nemo|org.gnome.Nautilus)>": "󰝰 ",	
 		"class<Gparted>":"",
