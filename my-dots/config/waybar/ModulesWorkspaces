@@ -237,6 +237,10 @@
 		"class<tor browser>": " ",
 		"class<firefox-developer-edition>": "🦊 ",
 
+		// class+title outranks the title-only rules below, so a GitHub page whose title mentions
+		// e.g. "Discord" (the yapfast repo) keeps a GitHub icon instead of the Discord one
+		"class<(firefox|firefox-esr|org.mozilla.firefox|librewolf|floorp|mercury-browser|[Cc]achy-browser)> title<.*GitHub.*>": " ",
+
 		// Claude Code prefixes the terminal title with ✳ (idle) or a spinner frame (working);
 		// class+title rules outrank class-only ones in Waybar, so this wins over plain kitty
 		"class<(kitty|konsole|[Aa]lacritty)> title<(✳|✻|✶|✽|✢|·|◐|◓|◑|◒|⠂|⠐|⠈|⠁|⠄|⠠) .*>": "<span font_family='Claude Icon'>􌰀</span> ",
