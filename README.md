@@ -6,6 +6,29 @@ questions asked.
 Based on [JaKooLit's KooL Hyprland](https://github.com/LinuxBeginnings/Debian-Hyprland)
 installer and dotfiles.
 
+![Desktop: fastfetch at its full, compact and mini sizes](assets/screenshots/desktop.jpg)
+
+<table>
+  <tr>
+    <td><img src="assets/screenshots/workspace.jpg" alt="kitty with fastfetch, btop and Thunar tiled"></td>
+    <td><img src="assets/screenshots/rofi-launcher.jpg" alt="rofi app launcher"></td>
+  </tr>
+  <tr>
+    <td align="center">Tiled workspace</td>
+    <td align="center">App launcher (SUPER+D)</td>
+  </tr>
+  <tr>
+    <td><img src="assets/screenshots/rofi-wallpaper.jpg" alt="rofi wallpaper picker"></td>
+    <td><img src="assets/screenshots/rofi-wifi.jpg" alt="rofi WiFi picker"></td>
+  </tr>
+  <tr>
+    <td align="center">Wallpaper picker (SUPER+W)</td>
+    <td align="center">WiFi picker (click the network module)</td>
+  </tr>
+</table>
+
+![Lock screen](assets/screenshots/lockscreen.jpg)
+
 ## Install
 
 ```bash
@@ -132,6 +155,8 @@ The picker starts with four special tiles: **Add Wallpaper**, **Random**, **Prev
   can get them back.
 
 When you change the wallpaper:
+
+![The same desktop on three wallpapers: fastfetch and the prompt take each one's accent](assets/screenshots/wallpaper-theming.jpg)
 
 - **Only the focused monitor changes.** Each monitor keeps its own wallpaper, and it comes
   back after a reboot.
